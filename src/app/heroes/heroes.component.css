@@ -1,0 +1,71 @@
+.heroes {
+  margin: 0 0 2em;
+  list-style-type: none;
+  padding: 0;
+  width: 15em;
+}
+
+.heroes li {
+  position: relative;
+  cursor: pointer;
+}
+
+.heroes li:hover {
+  left: 0.1em;
+}
+
+.heroes button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  margin: 0.25rem 0;
+  background-color: #eee;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+}
+
+.heroes button:hover {
+  color: #2c3a41;
+  background-color: #e6e6e6;
+  left: 0.1em;
+}
+
+.heroes button.selected {
+  background-color: #405061;
+  color: white;
+}
+
+.heroes button.selected:hover {
+  background-color: #505050;
+  color: white;
+}
+
+.heroes .badge {
+  display: inline-block;
+  font-size: small;
+  color: white;
+  padding: 0.4rem 0.65rem 0.35rem;
+  line-height: 1em;
+  margin-right: 0.8em;
+  background-color: #405061;
+  border-radius: 4px 0 0 4px;
+  min-width: 1.5rem;
+  text-align: center;
+}
+
+.heroes .selected .badge {
+  background-color: #303030;
+}
+
+.directive-demo {
+  margin-top: 2rem;
+}
+
+.directive-demo input {
+  margin-left: 0.5rem;
+  padding: 0.35rem 0.5rem;
+}
